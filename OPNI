@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Organization and Planning of Scientific Research</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .feedback {
+      text-align: center;
+      margin-bottom: 40px;
+      padding: 20px;
+      border: 2px solid #0077cc;
+      border-radius: 10px;
+      background-color: #f0f8ff;
+    }
+    .feedback h2 {
+      margin-bottom: 20px;
+    }
+    .feedback-forms {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .feedback-form {
+      flex: 1;
+      min-width: 300px;
+    }
+    .feedback-form h3 {
+      margin-bottom: 10px;
+    }
+    .week {
+      margin-bottom: 25px;
+      padding: 15px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+    }
+    .week h2 {
+      margin-bottom: 10px;
+    }
+    ul {
+      list-style-type: none;
+      padding-left: 0;
+    }
+    ul li {
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Organization and Planning of Scientific Research</h1>
+
+  <!-- Feedback widget block -->
+  <div class="feedback">
+    <h2>📩 Обратная связь</h2>
+    <div class="feedback-forms">
+      <div class="feedback-form">
+        <h3>Форма для вопросов</h3>
+        <!-- Online Test Pad Test Widget (#348885)-->
+        <div id="otp_wgt_g6kbcr6jdfzew"></div>
+        <script type="text/javascript">
+            var otp_wjs_dt = (new Date).getTime();
+            (function (w, d, n, s, rp) {
+                w[n] = w[n] || [];
+                rp = {};
+                w[n].push(function () {
+                    otp_render_widget(d.getElementById("otp_wgt_g6kbcr6jdfzew"), 'onlinetestpad.com', 'g6kbcr6jdfzew', rp);
+                }); 
+                s = d.createElement("script");
+                s.type = "text/javascript";
+                s.src = "//onlinetestpad.com/js/widget.js?" + otp_wjs_dt;
+                s.async = true;
+                d.getElementsByTagName("head")[0].appendChild(s);
+            })(this, this.document, "otp_widget_callbacks");
+        </script>
+      </div>
+
+      <div class="feedback-form">
+        <h3>Форма для заданий ДЕДЛАЙН ПОНЕДЕЛЬНИК 16.00!!!</h3>
+        <!-- Online Test Pad Test Widget (#348886)-->
+        <div id="otp_wgt_zmpwz2ghgg3t6"></div>
+        <script type="text/javascript">
+            var otp_wjs_dt = (new Date).getTime();
+            (function (w, d, n, s, rp) {
+                w[n] = w[n] || [];
+                rp = {};
+                w[n].push(function () {
+                    otp_render_widget(d.getElementById("otp_wgt_zmpwz2ghgg3t6"), 'onlinetestpad.com', 'zmpwz2ghgg3t6', rp);
+                }); 
+                s = d.createElement("script");
+                s.type = "text/javascript";
+                s.src = "//onlinetestpad.com/js/widget.js?" + otp_wjs_dt;
+                s.async = true;
+                d.getElementsByTagName("head")[0].appendChild(s);
+            })(this, this.document, "otp_widget_callbacks");
+        </script>
+      </div>
+    </div>
+  </div>
+
+  <!-- Week 1 -->
+  <div class="week">
+    <h2>Week 1</h2>
+    <ul>
+      <li>
+        <a href="https://opni.neocities.org/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%201%20%D0%9E%D0%9F%D0%9D%D0%98%20%D0%B2%D0%B2%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F%20(1).pdf" target="_blank">
+          Lecture 1 — Вводная
+        </a>
+      </li>
+      <li>
+        <a href="https://opni.neocities.org/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%201.docx.pdf" target="_blank">
+          Seminar 1 Assignment 1
+        </a>
+      </li>
+    </ul>
+  </div>
+</body>
+</html>
